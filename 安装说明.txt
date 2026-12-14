@@ -1,0 +1,23 @@
+抹茶小镇 · 莓果新装 3.2.0
+适用 macOS 12 或更新版本，兼容 Apple 芯片和 Intel Mac。
+
+打开 DMG，将“抹茶小镇”拖入 Applications 文件夹，然后从启动台打开。
+也可以解压应用 ZIP 后将应用移入 Applications。
+
+本版本使用本地临时签名，尚未经过 Apple Developer ID 签名与公证。
+在其他电脑首次打开时，macOS 可能会阻止运行。确认文件来自你信任的发布者后，可在“系统设置 → 隐私与安全性”中选择“仍要打开”，再确认。
+
+游戏资源包含在应用中，断网也可以玩。音乐在首次点击游戏后开始。
+游戏每 5 秒自动保存。可在设置簿中导入或导出 JSON 存档。
+网页版进度不会自动同步，请先从网页版导出，再在 Mac 版导入。
+该应用与之前 Mac 版使用相同应用标识，更新时会尝试延续原有存档。建议先导出备份。
+4K 档位增加渲染负担，可按设备性能调整。
+
+3.2.0 节日邮局 / Greeting Studio
+从设置或手账打开节日贺卡工作台，选择节日与语言，自由摆放贴纸。
+导出 PNG/PDF 或打印后，即可分享给朋友。
+在应用内直接发邮件，需要先配置个人 Resend API Key 与已验证发件地址。
+密钥仅保存在本机钥匙串，不包含在安装包、源码或存档内。
+
+Open Settings or Journal → Greetings. Choose an occasion and language, arrange stickers, then export PNG/PDF or print.
+Direct email requires your own Resend API key and verified sender, stored locally in macOS Keychain.

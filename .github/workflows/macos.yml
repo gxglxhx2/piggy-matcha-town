@@ -1,0 +1,29 @@
+name: Build macOS app
+on:
+  workflow_dispatch:
+  push:
+    branches: ['main']
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/build-mac.sh
+      - run: bash scripts/make-dmg.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PiggyMatchaTown-macOS
+          path: |
+            dist/*.zip
+            dist/*.dmg
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v3.2.0
+          name: "3.2.0 · 节日邮局 / Greeting Studio"
+          files: |
+            dist/*.zip
+            dist/*.dmg
+          body_path: RELEASE_NOTES.md
