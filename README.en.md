@@ -1,5 +1,37 @@
 # Piggy’s Matcha Town
 
+[Watch the gameplay trailer · 28s · 4.5 MB](https://raw.githubusercontent.com/gxglxhx2/piggy-matcha-town/main/media/town.mp4) · Piano soundtrack · Morning at Strawberry Post
+
+![Tea shop](media/shop.jpg)
+
+<details>
+<summary>Explore 11 more screenshots</summary>
+
+![garden](media/garden.jpg)
+
+![mill](media/mill.jpg)
+
+![home](media/home.jpg)
+
+![villa](media/villa.jpg)
+
+![map](media/map.jpg)
+
+![stock](media/stock.jpg)
+
+![catalog](media/catalog.jpg)
+
+![stickers](media/stickers.jpg)
+
+![checkout](media/checkout.jpg)
+
+![receipt](media/receipt.jpg)
+
+![studio](media/studio.jpg)
+
+</details>
+
+
 [简体中文](README.md) · [Download for Mac](https://github.com/gxglxhx2/piggy-matcha-town/releases/latest)
 
 Version 3.2.0 adds a greeting card studio to a watercolor-style 3D shopkeeping game.
