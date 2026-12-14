@@ -1,5 +1,37 @@
 # 德胜门小猪 · 抹茶小镇 / Piggy’s Matcha Town
 
+[观看实机短片 · 28 秒 · 4.5 MB](https://raw.githubusercontent.com/gxglxhx2/piggy-matcha-town/main/media/town.mp4) · 钢琴配乐《草莓邮局的清晨》
+
+![抹茶商店](media/shop.jpg)
+
+<details>
+<summary>展开查看另外 11 张游戏实景</summary>
+
+![茶园](media/garden.jpg)
+
+![石磨工坊](media/mill.jpg)
+
+![家园](media/home.jpg)
+
+![别墅](media/villa.jpg)
+
+![地图](media/map.jpg)
+
+![仓库](media/stock.jpg)
+
+![商品](media/catalog.jpg)
+
+![贴纸](media/stickers.jpg)
+
+![收银](media/checkout.jpg)
+
+![小票](media/receipt.jpg)
+
+![贺卡](media/studio.jpg)
+
+</details>
+
+
 [English](README.en.md) · [Mac 下载 / Download](https://github.com/gxglxhx2/piggy-matcha-town/releases/latest)
 
 3.2.0 节日贺卡版。一款水彩贴纸风格的 3D 休闲经营游戏，附带可以自由拼贴的节日贺卡工作台。
