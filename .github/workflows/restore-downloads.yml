@@ -1,0 +1,23 @@
+name: Restore published installer downloads
+on:
+  push:
+    branches: ['main']
+    paths: ['.github/workflows/restore-downloads.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const {owner,repo}=context.repo;
+            const {data:release}=await github.rest.repos.getReleaseByTag({owner,repo,tag:'v3.2.0'});
+            for(const file of [{"name":"PiggyMatchaTown-3.2.0-mac-universal.dmg","sha":"26ab32104986c86830dde406ee58558170329c4a"},{"name":"PiggyMatchaTown-3.2.0-mac-universal.zip","sha":"ddeb253a05c8e53be53bfcf554f245c0c6f65e2f"}]){
+              if(release.assets.some(a=>a.name===file.name))continue;
+              const {data:blob}=await github.rest.git.getBlob({owner,repo,file_sha:file.sha});
+              const data=Buffer.from(blob.content.replace(/\s/g,''),'base64');
+              await github.rest.repos.uploadReleaseAsset({owner,repo,release_id:release.id,name:file.name,data,headers:{'content-type':'application/octet-stream','content-length':data.length}});
+              core.info('Restored original '+file.name);
+            }
